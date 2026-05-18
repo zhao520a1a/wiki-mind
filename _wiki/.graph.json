@@ -1,0 +1,702 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-08T08:32:05Z",
+  "nodes": [
+    {
+      "id": "Agent-记忆与知识管理",
+      "title": "Agent 记忆与知识管理",
+      "type": "concept",
+      "sources": [
+        "季旭 博士-AI Agent 的记忆中间件：火山 Mem0 架构拆解及落地实践.pdf",
+        "施凯-Agent 记忆系统在 eBay 支付风控团队的探索与实践.pdf",
+        "赵文成-从个人经验到组织资产：小米运维知识沉淀的闭环实践.pdf",
+        "卢亿雷-DeepResearch X OpenClaw：实现路径与 Token 成本控制.pdf"
+      ],
+      "seeAlso": [
+        "AI-Coding-平台与工程实践",
+        "Agent架构-多智能体-群体智能",
+        "基础设施-调度与-Agent_Runtime"
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "_wiki/Agent-记忆与知识管理.md",
+      "title": "Agent 记忆与知识管理",
+      "type": "concept",
+      "seeAlso": [
+        "_wiki/AI Coding 平台与工程实践.md",
+        "_wiki/Agent 运行时与工作流编排.md"
+      ],
+      "sources": [
+        {
+          "title": "季旭 博士-AI Agent 的记忆中间件：火山 Mem0 架构拆解及落地实践.pdf"
+        },
+        {
+          "title": "施凯-Agent 记忆系统在 eBay 支付风控团队的探索与实践.pdf"
+        },
+        {
+          "title": "赵文成-从个人经验到组织资产：小米运维知识沉淀的闭环实践.pdf"
+        },
+        {
+          "title": "卢亿雷-DeepResearch X OpenClaw：实现路径与 Token 成本控制.pdf"
+        }
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "测试自动化-UI自动化",
+      "title": "测试自动化 / UI 自动化",
+      "type": "concept",
+      "sources": [
+        "仲思宇-基于业务流程管理的客户端AI Agent智能化测试实践.pdf",
+        "张亦驰-小红书 GUI Agent 在智能化测试中的工程落地实践.pdf",
+        "邓小红-AI 搜索场景下的生成式 UI 工程实践.pdf",
+        "黄兆嵩-把 UI 生成接进流水线：基于半监督评测体系的 UI 自动化生产实践.pdf",
+        "项泳彪-淘宝闪购AI 驱动 UI 自动化提效实践.pdf"
+      ],
+      "seeAlso": [
+        "AIOps-SRE-运维",
+        "可观测性-质量保障-安全",
+        "交互范式-生成式UI"
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "教育-游戏-娱乐",
+      "title": "教育 / 游戏 / 娱乐",
+      "type": "concept",
+      "sources": [
+        "郭春晓-蚂蚁阿福：从 0 到生产的医疗 Agent 工程化落地.pdf",
+        "尹辰轩-多模态+Agent 在培训与教育领域的应用.pdf",
+        "党宇航-当玩家成为\"神\"，他希望与怎样的 AI 共处？.pdf"
+      ],
+      "seeAlso": [
+        "多模态-图像生成-语音",
+        "Agent架构-多智能体-群体智能",
+        "企业级应用与行业实践"
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "_wiki/Agent架构-多智能体-群体智能.md",
+      "title": "Agent 架构 / 多智能体 / 群体智能",
+      "type": "concept",
+      "seeAlso": [
+        "_wiki/多模态 / 图像生成 / 语音.md",
+        "_wiki/推理架构 / 推理引擎.md"
+      ],
+      "sources": [
+        {
+          "title": "李哲 博士-从\"不可验证\"到\"可迭代\"：分析型 AI 的多智能体工程实践.pdf"
+        },
+        {
+          "title": "晁岳攀 (鸟窝)-智能体架构的降龙十八掌：从原型到工程落地的\"生死取舍\".pdf"
+        },
+        {
+          "title": "张昊阳-Evomap如何让Agent从单体智能到群体进化.pdf"
+        },
+        {
+          "title": "王新波-从 AI 取数到智能分析：企业级数据-Agent 的多阶段演进与工程化落地.pdf"
+        },
+        {
+          "title": "蔡明哲-从单点辅助到 Agent 闭环.pdf"
+        },
+        {
+          "title": "黄东旭-The Age of Autonomous Systems 自主系统的时代.pdf"
+        }
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "_wiki/组织变革-团队协作-产品.md",
+      "title": "组织变革-团队协作-产品",
+      "type": "concept",
+      "seeAlso": [
+        "_wiki/Agent.md",
+        "_wiki/AI-Native.md"
+      ],
+      "sources": [
+        {
+          "title": "徐文健-杀死\"流水线\"： ColaOS（ListenHub）如何构建 AI 时代的液态超级团队.pdf.md"
+        },
+        {
+          "title": "苏杰-从\"工具\"到\"同事\"——AI 时代的产品进化.pdf.md"
+        },
+        {
+          "title": "打破\"人月神话\"，Agent 重塑风控场景产运研职能-王东旭.pdf.md"
+        }
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "_wiki/log.md",
+      "title": "Wiki 编译日志",
+      "type": "reference",
+      "seeAlso": [],
+      "sources": []
+    },
+    {
+      "id": "具身智能-机器人-IoT",
+      "title": "具身智能 / 机器人 / IoT",
+      "type": "concept",
+      "sources": [
+        "李元庆-具身智能 Agent：从 VLA:VA 模型到物理世界交互的落地实践.pdf",
+        "何泳澔-面向工业场景的机器人操作（Robotic Manipulation）方案设计及落地实践.pdf",
+        "赵晗-数据闭环的差异化重构：从百 PB 自动驾驶经验到具身智能 AI 原生基建实践.pdf",
+        "王思文-面向IoT 主动智能的用户历史压缩建模与生成式推荐实践.pdf"
+      ],
+      "seeAlso": [
+        "多模态-图像生成-语音",
+        "Agent架构-多智能体-群体智能",
+        "Agent-记忆与知识管理"
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "多模态-图像生成-语音",
+      "title": "多模态 / 图像生成 / 语音",
+      "type": "concept",
+      "sources": [
+        "韩剑-自回归模型在视觉生成领域中的应用.pdf",
+        "朱江云-从 LLM 到 Omni：vLLM-Omni 的全模态推理架构演进.pdf",
+        "张延钊-Qwen-VL-Embedding：多模态向量与排序模型的发展与应用.pdf",
+        "郭清沛-Ming-Flash-Omni：全模态统一大模型的关键技术与实践.pdf",
+        "王曜明 博士-理解与生成一体化：统一多模态大模型的自回归路线.pdf",
+        "李云鑫-从 Copilot 到 Director：多模态智能体如何接管 AIGC 流程.pdf"
+      ],
+      "seeAlso": [
+        "Agent架构-多智能体-群体智能",
+        "具身智能-机器人-IoT",
+        "交互范式-生成式UI"
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "_wiki/企业级应用与行业实践.md",
+      "title": "企业级应用与行业实践",
+      "type": "concept",
+      "seeAlso": [
+        "_wiki/AI Coding 平台与工程实践.md",
+        "_wiki/Agent架构-多智能体-群体智能.md",
+        "_wiki/AIOps_-_SRE_-_运维.md",
+        "_wiki/Agent 记忆与知识管理.md"
+      ],
+      "sources": [
+        {
+          "title": "赵钰莹-企业 AI 应用全景：从试点热潮到规模落地的真实分水岭.pdf"
+        },
+        {
+          "title": "邰康盛-蔚来销售大模型的工程应用与优化实践.pdf"
+        },
+        {
+          "title": "石孝钢-京东零售 AIGC 百亿素材供给实践.pdf"
+        },
+        {
+          "title": "董正心-AI 大模型重塑垂域任务：淘宝闪购搜推商品理解的全新建模.pdf"
+        },
+        {
+          "title": "胡宜峰-面向内容风控垂直领域的大小模型研发实践.pdf"
+        },
+        {
+          "title": "何之真-存量修复 + 增量拦截：B 站代码债务治理实践.pdf"
+        }
+      ]
+    },
+    {
+      "id": "_wiki/AI-Coding-平台与工程实践.md",
+      "title": "AI Coding 平台与工程实践",
+      "type": "concept",
+      "seeAlso": [
+        "_wiki/Agent 记忆与知识管理.md",
+        "_wiki/Agent 运行时与工作流编排.md",
+        "_wiki/Harness Engineering.md"
+      ],
+      "sources": [
+        {
+          "title": "徐翔-尽在上下文——JoyCode 的企业级 AI Coding 实践.pdf"
+        },
+        {
+          "title": "彭佩乔-让每个员工都有一个 Coding Agent：蚂蚁 Vibe Coding 平台落地半年后的实践经验 .pdf"
+        },
+        {
+          "title": "邓立山-可复制的 AI Coding 全栈实战：比 OpenSpec 更轻量、更丝滑.pdf"
+        },
+        {
+          "title": "牛万鹏-构建 Coding Agent 的飞轮：Feedback Loop、Benchmark、Agent Engineers.pdf"
+        },
+        {
+          "title": "李文鹏-让 AI 运行在工程资产上：从 PRD 到上线的交付闭环、Hybrid 执行、 Doc 与 Code 联动.pdf"
+        },
+        {
+          "title": "刘刚-有道龙虾LobsterAI的养成与实践.pdf"
+        },
+        {
+          "title": "李克华-淘宝闪购：从骑手智能助手业务落地到 Agent 平台化建设.pdf"
+        },
+        {
+          "title": "黄闻欣-超级团队进行时：从用 AI 到 AI 自己找活干.pdf"
+        },
+        {
+          "title": "曹偲-DSL-Spec：TocoAI 的后端 Harness Engineering 实践.pdf"
+        }
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "_wiki/具身智能-机器人-IoT.md",
+      "title": "具身智能 / 机器人 / IoT",
+      "type": "concept",
+      "seeAlso": [
+        "_wiki/Agent架构-多智能体-群体智能.md",
+        "_wiki/Agent 记忆与知识管理.md",
+        "_wiki/多模态-图像生成-语音.md"
+      ],
+      "sources": [
+        {
+          "title": "李元庆-具身智能 Agent：从 VLA:VA 模型到物理世界交互的落地实践.pdf"
+        },
+        {
+          "title": "何泳澔-面向工业场景的机器人操作（Robotic Manipulation）方案设计及落地实践.pdf"
+        },
+        {
+          "title": "赵晗-数据闭环的差异化重构：从百 PB 自动驾驶经验到具身智能 AI 原生基建实践.pdf"
+        },
+        {
+          "title": "王思文-面向IoT 主动智能的用户历史压缩建模与生成式推荐实践.pdf"
+        }
+      ]
+    },
+    {
+      "id": "_wiki/测试自动化-UI自动化.md",
+      "title": "测试自动化 / UI 自动化",
+      "type": "concept",
+      "seeAlso": [
+        "_wiki/AIOps / SRE / 运维.md"
+      ],
+      "sources": [
+        {
+          "title": "仲思宇-基于业务流程管理的客户端AI Agent智能化测试实践.pdf"
+        },
+        {
+          "title": "张亦驰-小红书 GUI Agent 在智能化测试中的工程落地实践.pdf"
+        },
+        {
+          "title": "邓小红-AI 搜索场景下的生成式 UI 工程实践.pdf"
+        },
+        {
+          "title": "黄兆嵩-把 UI 生成接进流水线：基于半监督评测体系的 UI 自动化生产实践.pdf"
+        },
+        {
+          "title": "项泳彪-淘宝闪购AI 驱动 UI 自动化提效实践.pdf"
+        }
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "企业级应用与行业实践",
+      "title": "企业级应用与行业实践",
+      "type": "concept",
+      "sources": [
+        "赵钰莹-企业 AI 应用全景：从试点热潮到规模落地的真实分水岭.pdf",
+        "邰康盛-蔚来销售大模型的工程应用与优化实践.pdf",
+        "石孝钢-京东零售 AIGC 百亿素材供给实践.pdf",
+        "董正心-AI 大模型重塑垂域任务：淘宝闪购搜推商品理解的全新建模.pdf",
+        "胡宜峰-面向内容风控垂直领域的大小模型研发实践.pdf",
+        "何之真-存量修复 + 增量拦截：B 站代码债务治理实践.pdf"
+      ],
+      "seeAlso": [
+        "AI-Coding-平台与工程实践",
+        "AIOps-SRE-运维",
+        "组织变革-团队协作-产品"
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "交互范式-生成式UI",
+      "title": "交互范式 / 生成式 UI",
+      "type": "concept",
+      "sources": [
+        "吕菲-从WIMP到RMCP.pdf",
+        "林瑞虹-生成式 UI ：AI 交互新模式探索.pdf"
+      ],
+      "seeAlso": [
+        "多模态-图像生成-语音",
+        "测试自动化-UI自动化",
+        "组织变革-团队协作-产品"
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "_wiki/主题分类整理.md",
+      "title": "Wiki 主题分类整理",
+      "type": "reference",
+      "seeAlso": [],
+      "sources": []
+    },
+    {
+      "id": "_wiki/AIOps-SRE-运维.md",
+      "title": "AIOps / SRE / 运维",
+      "type": "concept",
+      "seeAlso": [
+        "_wiki/测试自动化 / UI 自动化.md"
+      ],
+      "sources": [
+        {
+          "title": "马云雷-AIOps Agent在运维RCA场景下的研发范式与数据飞轮实践.pdf"
+        },
+        {
+          "title": "宁振航-从拉群救火到AI排查：端到端智能诊断体系的工程实践.pdf"
+        },
+        {
+          "title": "田云龙-AI-in-SRE-Loop.pdf"
+        },
+        {
+          "title": "郭勇良-复杂业务场景下 RCA Agent 的探索实践.pdf"
+        },
+        {
+          "title": "刘至浩-基于\"假设-验证\"闭环的 RCA Agent 实践.pdf"
+        },
+        {
+          "title": "蔡雪建-大前端性能优化新范式：AI 火焰图在亿级 App 中的落地.pdf"
+        },
+        {
+          "title": "裴彤 - 从 AIOps 到 Agent Ops：故障定位 Agent 的设计与实践.pdf"
+        },
+        {
+          "title": "闫文亮-让开关自我消亡：AI 赋能的 Feature Flag 全生命周期治理.pdf"
+        }
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "组织变革-团队协作-产品",
+      "title": "组织变革 / 团队协作 / 产品",
+      "type": "concept",
+      "sources": [
+        "徐文健-杀死\"流水线\"： ColaOS（ListenHub）如何构建 AI 时代的液态超级团队.pdf",
+        "苏杰-从\"工具\"到\"同事\"——AI 时代的产品进化.pdf",
+        "打破\"人月神话\"，Agent 重塑风控场景产运研职能-王东旭.pdf"
+      ],
+      "seeAlso": [
+        "AI Coding 平台与工程实践",
+        "企业级应用与行业实践",
+        "AIOps-SRE-运维"
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "基础设施-调度与-Agent_Runtime",
+      "title": "基础设施、调度与 Agent Runtime",
+      "type": "concept",
+      "sources": [
+        "当 K8s 遇见 Ray：大模型时代 AI Workload 调度的通用范式.pdf",
+        "季万强-面向 AI 原生负载的统一弹性调度体系：Aether 架构实践.pdf",
+        "吴杰-从烟囱到积木：基于 openYuanrong 的 AI Infra 实践.pdf",
+        "陶宇田-OpenSandbox：重新思考 Agent 时代的 Runtime.pdf",
+        "赵庆杰-从一次会话到亿级并发：构建可扩展、可隔离的 AI Agent 运行环境.pdf",
+        "From Computer Use to Datacenter Use for AI.pdf",
+        "陈彪-ZillizTown：基于 Milvus 与 Claude Code 打造企业版 OpenClaw.pdf"
+      ],
+      "seeAlso": [
+        "Agent-记忆与知识管理",
+        "AI-Coding-平台与工程实践",
+        "AIOps-SRE-运维"
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "_wiki/交互范式-生成式UI.md",
+      "title": "交互范式-生成式UI",
+      "type": "concept",
+      "seeAlso": [
+        "_wiki/多模态.md",
+        "_wiki/RMCP.md"
+      ],
+      "sources": [
+        {
+          "title": "吕菲-从WIMP到RMCP.pdf.md"
+        },
+        {
+          "title": "林瑞虹-生成式 UI ：AI 交互新模式探索.pdf.md"
+        }
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "AI-Coding-平台与工程实践",
+      "title": "AI Coding 平台与工程实践",
+      "type": "concept",
+      "sources": [
+        "徐翔-尽在上下文——JoyCode 的企业级 AI Coding 实践.pdf",
+        "彭佩乔-让每个员工都有一个 Coding Agent：蚂蚁 Vibe Coding 平台落地半年后的实践经验 .pdf",
+        "邓立山-可复制的 AI Coding 全栈实战：比 OpenSpec 更轻量、更丝滑.pdf",
+        "牛万鹏-构建 Coding Agent 的飞轮：Feedback Loop、Benchmark、Agent Engineers.pdf",
+        "李文鹏-让 AI 运行在工程资产上：从 PRD 到上线的交付闭环、Hybrid 执行、 Doc 与 Code 联动.pdf",
+        "刘刚-有道龙虾LobsterAI的养成与实践.pdf",
+        "李克华-淘宝闪购：从骑手智能助手业务落地到 Agent 平台化建设.pdf",
+        "黄闻欣-超级团队进行时：从用 AI 到 AI 自己找活干.pdf",
+        "曹偲-DSL-Spec：TocoAI 的后端 Harness Engineering 实践.pdf"
+      ],
+      "seeAlso": [
+        "Agent-记忆与知识管理",
+        "Agent架构-多智能体-群体智能",
+        "基础设施-调度与-Agent_Runtime",
+        "组织变革-团队协作-产品"
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "_wiki/可观测性-质量保障-安全.md",
+      "title": "可观测性 / 质量保障 / 安全",
+      "type": "concept",
+      "seeAlso": [
+        "_wiki/Agent架构-多智能体-群体智能.md",
+        "_wiki/AIOps_-_SRE_-_运维.md",
+        "_wiki/测试自动化_-_UI_自动化.md"
+      ],
+      "sources": [
+        {
+          "title": "钱世俊-给 Agent 做\"CT\"：大规模 Agent 的可观测与质量保障体系.pdf"
+        },
+        {
+          "title": "刘杨-让推理引擎可被\"看见\"：大模型推理端到端 Token 级可观测工程实践.pdf"
+        },
+        {
+          "title": "章平-从盲目调优到数据驱动-大规模 Agent 的评估工程实践.pdf"
+        },
+        {
+          "title": "Clement-从推理到执行：构建 AI Agent 全链路无侵入可观测体系.pdf"
+        },
+        {
+          "title": "Sunny Duan-智能体安全：基于AI Native的防御架构和实践.pdf"
+        }
+      ]
+    },
+    {
+      "id": "_wiki/推荐系统-搜索-数据分析.md",
+      "title": "推荐系统-搜索-数据分析",
+      "type": "concept",
+      "seeAlso": [
+        "_wiki/多模态.md",
+        "_wiki/Agent.md"
+      ],
+      "sources": [
+        {
+          "title": "杨培军-xLLM-Rec：面向生成式推荐的高性能推理.pdf.md"
+        },
+        {
+          "title": "李卓豪-从 Copilot 到 DataAgent：企业级智能数据开发治理平台的技术演进和实践.pdf.md"
+        }
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "AIOps-SRE-运维",
+      "title": "AIOps / SRE / 运维",
+      "type": "concept",
+      "sources": [
+        "马云雷-AIOps Agent在运维RCA场景下的研发范式与数据飞轮实践.pdf",
+        "宁振航-从拉群救火到AI排查：端到端智能诊断体系的工程实践.pdf",
+        "田云龙-AI-in-SRE-Loop.pdf",
+        "郭勇良-复杂业务场景下 RCA Agent 的探索实践.pdf",
+        "刘至浩-基于\"假设-验证\"闭环的 RCA Agent 实践.pdf",
+        "蔡雪建-大前端性能优化新范式：AI 火焰图在亿级 App 中的落地.pdf",
+        "裴彤 - 从 AIOps 到 Agent Ops：故障定位 Agent 的设计与实践.pdf",
+        "闫文亮-让开关自我消亡：AI 赋能的 Feature Flag 全生命周期治理.pdf"
+      ],
+      "seeAlso": [
+        "测试自动化-UI自动化",
+        "可观测性-质量保障-安全",
+        "基础设施-调度与-Agent_Runtime"
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "可观测性-质量保障-安全",
+      "title": "可观测性 / 质量保障 / 安全",
+      "type": "concept",
+      "sources": [
+        "钱世俊-给 Agent 做\"CT\"：大规模 Agent 的可观测与质量保障体系.pdf",
+        "刘杨-让推理引擎可被\"看见\"：大模型推理端到端 Token 级可观测工程实践.pdf",
+        "章平-从盲目调优到数据驱动-大规模 Agent 的评估工程实践.pdf",
+        "Clement-从推理到执行：构建 AI Agent 全链路无侵入可观测体系.pdf",
+        "Sunny Duan-智能体安全：基于AI Native的防御架构和实践.pdf"
+      ],
+      "seeAlso": [
+        "Agent架构-多智能体-群体智能",
+        "AIOps-SRE-运维",
+        "测试自动化-UI自动化"
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "_wiki/教育-游戏-娱乐.md",
+      "title": "教育-游戏-娱乐",
+      "type": "concept",
+      "seeAlso": [
+        "_wiki/多模态.md",
+        "_wiki/Agent.md",
+        "_wiki/医疗.md"
+      ],
+      "sources": [
+        {
+          "title": "郭春晓-蚂蚁阿福：从 0 到生产的医疗 Agent 工程化落地.pdf.md"
+        },
+        {
+          "title": "尹辰轩-多模态+Agent 在培训与教育领域的应用.pdf.md"
+        },
+        {
+          "title": "党宇航-当玩家成为\"神\"，他希望与怎样的 AI 共处？.pdf.md"
+        }
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "推荐系统-搜索-数据分析",
+      "title": "推荐系统 / 搜索 / 数据分析",
+      "type": "concept",
+      "sources": [
+        "杨培军-xLLM-Rec：面向生成式推荐的高性能推理.pdf",
+        "李卓豪-从 Copilot 到 DataAgent：企业级智能数据开发治理平台的技术演进和实践.pdf"
+      ],
+      "seeAlso": [
+        "多模态-图像生成-语音",
+        "AI-Coding-平台与工程实践",
+        "企业级应用与行业实践"
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "_wiki/基础设施-调度与-Agent_Runtime.md",
+      "title": "基础设施、调度与 Agent Runtime",
+      "type": "concept",
+      "seeAlso": [
+        "_wiki/企业级应用与行业实践.md",
+        "_wiki/Agent架构-多智能体-群体智能.md",
+        "_wiki/AIOps_-_SRE_-_运维.md",
+        "_wiki/AI Coding 平台与工程实践.md"
+      ],
+      "sources": [
+        {
+          "title": "当 K8s 遇见 Ray：大模型时代 AI Workload 调度的通用范式.pdf"
+        },
+        {
+          "title": "季万强-面向 AI 原生负载的统一弹性调度体系：Aether 架构实践.pdf"
+        },
+        {
+          "title": "吴杰-从烟囱到积木：基于 openYuanrong 的 AI Infra 实践.pdf"
+        },
+        {
+          "title": "陶宇田-OpenSandbox：重新思考 Agent 时代的 Runtime.pdf"
+        },
+        {
+          "title": "赵庆杰-从一次会话到亿级并发：构建可扩展、可隔离的 AI Agent 运行环境.pdf"
+        },
+        {
+          "title": "From Computer Use to Datacenter Use for AI.pdf"
+        },
+        {
+          "title": "陈彪-ZillizTown：基于 Milvus 与 Claude Code 打造企业版 OpenClaw.pdf"
+        }
+      ]
+    },
+    {
+      "id": "_wiki/多模态-图像生成-语音.md",
+      "title": "多模态 / 图像生成 / 语音",
+      "type": "concept",
+      "seeAlso": [
+        "_wiki/Agent 架构 / 多智能体 / 群体智能.md",
+        "_wiki/推理架构 / 推理引擎.md"
+      ],
+      "sources": [
+        {
+          "title": "韩剑-自回归模型在视觉生成领域中的应用.pdf"
+        },
+        {
+          "title": "朱江云-从 LLM 到 Omni：vLLM-Omni 的全模态推理架构演进.pdf"
+        },
+        {
+          "title": "张延钊-Qwen-VL-Embedding：多模态向量与排序模型的发展与应用.pdf"
+        },
+        {
+          "title": "郭清沛-Ming-Flash-Omni：全模态统一大模型的关键技术与实践.pdf"
+        },
+        {
+          "title": "王曜明 博士-理解与生成一体化：统一多模态大模型的自回归路线.pdf"
+        },
+        {
+          "title": "李云鑫-从 Copilot 到 Director：多模态智能体如何接管 AIGC 流程.pdf"
+        }
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    },
+    {
+      "id": "Agent架构-多智能体-群体智能",
+      "title": "Agent 架构 / 多智能体 / 群体智能",
+      "type": "concept",
+      "sources": [
+        "李哲 博士-从\"不可验证\"到\"可迭代\"：分析型 AI 的多智能体工程实践.pdf",
+        "晁岳攀 (鸟窝)-智能体架构的降龙十八掌：从原型到工程落地的\"生死取舍\".pdf",
+        "张昊阳-Evomap如何让Agent从单体智能到群体进化.pdf",
+        "王新波-从 AI 取数到智能分析：企业级数据-Agent 的多阶段演进与工程化落地.pdf",
+        "蔡明哲-从单点辅助到 Agent 闭环.pdf",
+        "黄东旭-The Age of Autonomous Systems 自主系统的时代.pdf"
+      ],
+      "seeAlso": [
+        "多模态-图像生成-语音",
+        "Agent-记忆与知识管理",
+        "基础设施-调度与-Agent_Runtime",
+        "可观测性-质量保障-安全"
+      ],
+      "confidence": "high",
+      "created": "2026-04-22",
+      "updated": "2026-04-22"
+    }
+  ]
+}

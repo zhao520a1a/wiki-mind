@@ -1,0 +1,5 @@
+# KBase Mind Git defaults
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp

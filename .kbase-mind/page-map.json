@@ -1,0 +1,366 @@
+{
+  "6297d136-ce1c-4664-b488-e10d47d5087c": {
+    "title": "测试自动化-UI自动化",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/测试自动化-UI自动化.md"
+  },
+  "fdf25170-c181-4d68-aef1-787dd8157c57": {
+    "title": "陶宇田-OpenSandbox：重新思考 Agent 时代的 Runtime.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/陶宇田-OpenSandbox：重新思考 Agent 时代的 Runtime.pdf.md"
+  },
+  "1bd9cddf-5094-44c9-8791-e3d1ee4ea478": {
+    "title": "赵庆杰-从一次会话到亿级并发：构建可扩展、可隔离的 AI Agent 运行环境.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/赵庆杰-从一次会话到亿级并发：构建可扩展、可隔离的 AI Agent 运行环境.pdf.md"
+  },
+  "0d8f617d-edea-49b0-a750-6c80c0f31175": {
+    "title": "朱江云-从 LLM 到 Omni：vLLM-Omni 的全模态推理架构演进.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/朱江云-从 LLM 到 Omni：vLLM-Omni 的全模态推理架构演进.pdf.md"
+  },
+  "b7cbbf1e-c7f1-49d8-aa8e-652101a01359": {
+    "title": "当 K8s 遇见 Ray：大模型时代 AI Workload 调度的通用范式.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/当 K8s 遇见 Ray：大模型时代 AI Workload 调度的通用范式.pdf.md"
+  },
+  "acb5532d-8cfa-4deb-8888-c128c0f26ea8": {
+    "title": "李克华-淘宝闪购：从骑手智能助手业务落地到 Agent 平台化建设.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/李克华-淘宝闪购：从骑手智能助手业务落地到 Agent 平台化建设.pdf.md"
+  },
+  "7f443daa-d0e3-44fd-b228-f3e3c85dc2b4": {
+    "title": "赵文成-从个人经验到组织资产：小米运维知识沉淀的闭环实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/赵文成-从个人经验到组织资产：小米运维知识沉淀的闭环实践.pdf.md"
+  },
+  "3415a26d-add7-4ba5-95d4-a7d093b0e309": {
+    "title": "仲思宇-基于业务流程管理的客户端AI Agent智能化测试实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/仲思宇-基于业务流程管理的客户端AI Agent智能化测试实践.pdf.md"
+  },
+  "c0338d52-7d04-4f30-87b6-ec673ca4e14b": {
+    "title": "彭佩乔-让每个员工都有一个 Coding Agent：蚂蚁 Vibe Coding 平台落地半年后的实践经验 .pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/彭佩乔-让每个员工都有一个 Coding Agent：蚂蚁 Vibe Coding 平台落地半年后的实践经验 .pdf.md"
+  },
+  "14753e86-df31-49e9-be74-05d7c57290e4": {
+    "title": "企业级应用与行业实践",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/企业级应用与行业实践.md"
+  },
+  "6ee6f8e9-d7ac-42d2-bc1c-0d1eb9bdb0a3": {
+    "title": "打破&ldquo;人月神话&rdquo;，Agent 重塑风控场景产运研职能-王东旭.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/打破&ldquo;人月神话&rdquo;，Agent 重塑风控场景产运研职能-王东旭.pdf.md"
+  },
+  "1629ad31-427c-4d3f-8dc4-562699433187": {
+    "title": "基础设施-调度与-Agent_Runtime",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/基础设施-调度与-Agent_Runtime.md"
+  },
+  "af53cba5-5b36-4f8f-ac0b-e248221efb59": {
+    "title": "裴彤 - 从 AIOps 到 Agent Ops：故障定位 Agent 的设计与实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/裴彤 - 从 AIOps 到 Agent Ops：故障定位 Agent 的设计与实践.pdf.md"
+  },
+  "65c1cb6e-3bda-4c90-9b1f-95b076be998a": {
+    "title": "AI-Coding-平台与工程实践",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/AI-Coding-平台与工程实践.md"
+  },
+  "93077a3b-fdf9-4cb6-8d05-a7cb217018d9": {
+    "title": "牛万鹏-构建 Coding Agent 的飞轮：Feedback Loop、Benchmark、Agent Engineers.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/牛万鹏-构建 Coding Agent 的飞轮：Feedback Loop、Benchmark、Agent Engineers.pdf.md"
+  },
+  "db252a11-a4a8-4b1d-81ff-3d9346286f1a": {
+    "title": "MASS-RAG_ Multi-Agent Synthesis Retrieval-Augmented Generation.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/MASS-RAG_ Multi-Agent Synthesis Retrieval-Augmented Generation.pdf.md"
+  },
+  "34ef17af-f8ac-4511-bc06-4d57a5df66dd": {
+    "title": "陈彪-ZillizTown：基于 Milvus 与 Claude Code 打造企业版 OpenClaw.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/陈彪-ZillizTown：基于 Milvus 与 Claude Code 打造企业版 OpenClaw.pdf.md"
+  },
+  "e4ad172e-6f65-477c-9775-20984daf4471": {
+    "title": "张昊阳-Evomap如何让Agent从单体智能到群体进化.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/张昊阳-Evomap如何让Agent从单体智能到群体进化.pdf.md"
+  },
+  "52517726-eb7e-4b5a-8996-121170fd8df9": {
+    "title": "李云鑫-从 Copilot 到 Director：多模态智能体如何接管 AIGC 流程.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/李云鑫-从 Copilot 到 Director：多模态智能体如何接管 AIGC 流程.pdf.md"
+  },
+  "ffdc38a5-f380-4ba7-bf88-287a177bad92": {
+    "title": "组织变革-团队协作-产品",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/组织变革-团队协作-产品.md"
+  },
+  "d3d2f72f-9583-4cc7-8f4e-1bb858fa00a6": {
+    "title": "蔡雪建-大前端性能优化新范式：AI 火焰图在亿级 App 中的落地.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/蔡雪建-大前端性能优化新范式：AI 火焰图在亿级 App 中的落地.pdf.md"
+  },
+  "7b530946-57d0-4fd6-8a57-c71f6b827b48": {
+    "title": "苏杰-从&ldquo;工具&rdquo;到&ldquo;同事&rdquo;&mdash;&mdash;AI 时代的产品进化.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/苏杰-从&ldquo;工具&rdquo;到&ldquo;同事&rdquo;&mdash;&mdash;AI 时代的产品进化.pdf.md"
+  },
+  "214a083c-f790-4804-b66d-5d728b3156e1": {
+    "title": "徐翔-尽在上下文&mdash;&mdash;JoyCode 的企业级 AI Coding 实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/徐翔-尽在上下文&mdash;&mdash;JoyCode 的企业级 AI Coding 实践.pdf.md"
+  },
+  "605d1722-0d80-40df-805a-1d7c08f1f5b9": {
+    "title": "赵钰莹-企业 AI 应用全景：从试点热潮到规模落地的真实分水岭.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/赵钰莹-企业 AI 应用全景：从试点热潮到规模落地的真实分水岭.pdf.md"
+  },
+  "f604b967-b17a-42df-b821-052731851b6a": {
+    "title": "刘刚-有道龙虾LobsterAI的养成与实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/刘刚-有道龙虾LobsterAI的养成与实践.pdf.md"
+  },
+  "354a58a5-eb81-4c42-a316-54d8b2e0fb38": {
+    "title": "log",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/log.md"
+  },
+  "e042b879-18dc-4e23-a4b7-a44e6a33b7a1": {
+    "title": "刘至浩-基于 &ldquo;假设-验证&rdquo; 闭环的 RCA Agent 实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/刘至浩-基于 &ldquo;假设-验证&rdquo; 闭环的 RCA Agent 实践.pdf.md"
+  },
+  "96bda4f2-3df4-4693-b621-aa7979d9c8d5": {
+    "title": "项泳彪-淘宝闪购AI 驱动 UI 自动化提效实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/项泳彪-淘宝闪购AI 驱动 UI 自动化提效实践.pdf.md"
+  },
+  "4bcc25e9-1060-48b3-ba61-cfeac6f4e9a7": {
+    "title": "教育-游戏-娱乐",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/教育-游戏-娱乐.md"
+  },
+  "d98b2601-db1e-46ca-9661-847bc5e80ae5": {
+    "title": "董正心-AI 大模型重塑垂域任务：淘宝闪购搜推商品理解的全新建模.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/董正心-AI 大模型重塑垂域任务：淘宝闪购搜推商品理解的全新建模.pdf.md"
+  },
+  "45500c0f-ff02-44b5-9d1a-edbd87090712": {
+    "title": "log",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/log.md"
+  },
+  "fede346b-a31e-48ec-b2aa-61e497735830": {
+    "title": "郭勇良-复杂业务场景下 RCA Agent 的探索实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/郭勇良-复杂业务场景下 RCA Agent 的探索实践.pdf.md"
+  },
+  "48c0cb18-a084-40ef-9210-9fc0dc4a542e": {
+    "title": "多模态-图像生成-语音",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/多模态-图像生成-语音.md"
+  },
+  "f1343a96-a589-4a24-baae-2bb963ee5d9c": {
+    "title": "Clement-从推理到执行：构建 AI Agent 全链路无侵入可观测体系.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/Clement-从推理到执行：构建 AI Agent 全链路无侵入可观测体系.pdf.md"
+  },
+  "c741812a-e076-4280-b305-6407932a8b44": {
+    "title": "施凯-Agent 记忆系统在 eBay 支付风控团队的探索与实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/施凯-Agent 记忆系统在 eBay 支付风控团队的探索与实践.pdf.md"
+  },
+  "179fa59b-f2d2-4b62-a655-e12a22d5553f": {
+    "title": "韦韬博士-智能革命时代：自主智能体兴起与安全范式重塑.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/韦韬博士-智能革命时代：自主智能体兴起与安全范式重塑.pdf.md"
+  },
+  "cc328dd8-e6e9-4ab5-be66-56c3fc61215c": {
+    "title": "From Computer Use to Datacenter Use for AI.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/From Computer Use to Datacenter Use for AI.pdf.md"
+  },
+  "44e13e1b-ada6-440c-8d91-8cbf3ed5c7e7": {
+    "title": "可观测性-质量保障-安全",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/可观测性-质量保障-安全.md"
+  },
+  "6ca20243-a177-4ea3-9aff-94a80fcb92f8": {
+    "title": "交互范式-生成式UI",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/交互范式-生成式UI.md"
+  },
+  "f5fc6d75-c161-4470-b33e-e07efad92ca2": {
+    "title": "推荐系统-搜索-数据分析",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/推荐系统-搜索-数据分析.md"
+  },
+  "b877c5fd-67c1-461c-98df-7e555f8925e4": {
+    "title": "季旭 博士-AI Agent 的记忆中间件：火山 Mem0 架构拆解及落地实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/季旭 博士-AI Agent 的记忆中间件：火山 Mem0 架构拆解及落地实践.pdf.md"
+  },
+  "4ec306fd-16a5-4c04-9fcf-3b33d6610701": {
+    "title": "季万强-面向 AI 原生负载的统一弹性调度体系：Aether 架构实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/季万强-面向 AI 原生负载的统一弹性调度体系：Aether 架构实践.pdf.md"
+  },
+  "ffe1aebb-7c43-444b-a709-c0604ee1fe4d": {
+    "title": "王曜明 博士-理解与生成一体化：统一多模态大模型的自回归路线.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/王曜明 博士-理解与生成一体化：统一多模态大模型的自回归路线.pdf.md"
+  },
+  "16303fb8-84fa-4cff-b4ee-2b97091d0b7e": {
+    "title": "吴杰-从烟囱到积木：基于 openYuanrong 的 AI Infra 实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/吴杰-从烟囱到积木：基于 openYuanrong 的 AI Infra 实践.pdf.md"
+  },
+  "346692d6-4566-471c-b30e-a154a672a24a": {
+    "title": "李元庆-具身智能 Agent：从 VLA:VA 模型到物理世界交互的落地实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/李元庆-具身智能 Agent：从 VLA:VA 模型到物理世界交互的落地实践.pdf.md"
+  },
+  "c793a1d0-9756-4f7c-b186-a64370d8f53f": {
+    "title": "王新波-从 AI 取数到智能分析：企业级数据-Agent 的多阶段演进与工程化落地.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/王新波-从 AI 取数到智能分析：企业级数据-Agent 的多阶段演进与工程化落地.pdf.md"
+  },
+  "1f9d718e-43c5-49ca-982c-0a716ccababb": {
+    "title": "邓小红-AI 搜索场景下的生成式 UI 工程实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/邓小红-AI 搜索场景下的生成式 UI 工程实践.pdf.md"
+  },
+  "bf0585ee-e37b-42ba-bfc2-e3543cd3242f": {
+    "title": "张亦驰-小红书 GUI Agent 在智能化测试中的工程落地实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/张亦驰-小红书 GUI Agent 在智能化测试中的工程落地实践.pdf.md"
+  },
+  "82c585e6-4320-425a-8377-f5b1ca31be44": {
+    "title": "马云雷-AIOps Agent在运维RCA场景下的研发范式与数据飞轮实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/马云雷-AIOps Agent在运维RCA场景下的研发范式与数据飞轮实践.pdf.md"
+  },
+  "f26eab26-9186-4dd9-974d-849bd6947c10": {
+    "title": "何之真-存量修复 + 增量拦截：B 站代码债务治理实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/何之真-存量修复 + 增量拦截：B 站代码债务治理实践.pdf.md"
+  },
+  "11de550d-f1d8-46df-a9aa-594852318dbf": {
+    "title": "黄东旭-The Age of Autonomous Systems 自主系统的时代.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/黄东旭-The Age of Autonomous Systems 自主系统的时代.pdf.md"
+  },
+  "6676d78e-f8b8-4a77-9900-53b81dddc943": {
+    "title": "晁岳攀 (鸟窝)-智能体架构的降龙十八掌：从原型到工程落地的&ldquo;生死取舍&rdquo;.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/晁岳攀 (鸟窝)-智能体架构的降龙十八掌：从原型到工程落地的&ldquo;生死取舍&rdquo;.pdf.md"
+  },
+  "c47c3c74-ee32-443d-bfec-03bcf5e15b1a": {
+    "title": "王思文-面向IoT 主动智能的用户历史压缩建模与生成式推荐实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/王思文-面向IoT 主动智能的用户历史压缩建模与生成式推荐实践.pdf.md"
+  },
+  "92d2b92c-08db-4e6c-95f5-ea569354d916": {
+    "title": "钱世俊-给 Agent 做&ldquo;CT&rdquo;：大规模 Agent 的可观测与质量保障体系.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/钱世俊-给 Agent 做&ldquo;CT&rdquo;：大规模 Agent 的可观测与质量保障体系.pdf.md"
+  },
+  "9567fabd-20dd-4bcd-938f-01268f714a90": {
+    "title": "邓立山-可复制的 AI Coding 全栈实战：比 OpenSpec 更轻量、更丝滑.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/邓立山-可复制的 AI Coding 全栈实战：比 OpenSpec 更轻量、更丝滑.pdf.md"
+  },
+  "16fb11b6-ab2f-4e64-81f4-19e9dc63f36c": {
+    "title": "章平-从盲目调优到数据驱动-大规模 Agent 的评估工程实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/章平-从盲目调优到数据驱动-大规模 Agent 的评估工程实践.pdf.md"
+  },
+  "bed5b41f-7642-4253-bcc0-6432012b2a8a": {
+    "title": "赵晗-数据闭环的差异化重构：从百 PB 自动驾驶经验到具身智能 AI 原生基建实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/赵晗-数据闭环的差异化重构：从百 PB 自动驾驶经验到具身智能 AI 原生基建实践.pdf.md"
+  },
+  "f9e86573-f326-4a26-b398-b096744c30e1": {
+    "title": "徐文健-杀死&ldquo;流水线&rdquo;： ColaOS（ListenHub）如何构建 AI 时代的液态超级团队.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/徐文健-杀死&ldquo;流水线&rdquo;： ColaOS（ListenHub）如何构建 AI 时代的液态超级团队.pdf.md"
+  },
+  "427a38f4-6853-457a-a0ed-982a6d7efe8c": {
+    "title": "黄兆嵩-把 UI 生成接进流水线：基于半监督评测体系的 UI 自动化生产实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/黄兆嵩-把 UI 生成接进流水线：基于半监督评测体系的 UI 自动化生产实践.pdf.md"
+  },
+  "1f6c5ce7-1473-4e1d-8408-c1d9fe8fda0e": {
+    "title": "张延钊-Qwen-VL-Embedding：多模态向量与排序模型的发展与应用.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/张延钊-Qwen-VL-Embedding：多模态向量与排序模型的发展与应用.pdf.md"
+  },
+  "aaf139cc-9a61-4f69-9905-03a5a0438962": {
+    "title": "Sunny Duan-智能体安全：基于AI Native的防御架构和实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/Sunny Duan-智能体安全：基于AI Native的防御架构和实践.pdf.md"
+  },
+  "af88a397-fda0-49aa-81af-26f4e9c8f5db": {
+    "title": "李哲 博士-从&ldquo;不可验证&rdquo;到&ldquo;可迭代&rdquo;：分析型 AI 的多智能体工程实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/李哲 博士-从&ldquo;不可验证&rdquo;到&ldquo;可迭代&rdquo;：分析型 AI 的多智能体工程实践.pdf.md"
+  },
+  "d4c11e6c-720e-4255-96d0-a8570033e80f": {
+    "title": "蔡明哲-从单点辅助到 Agent 闭环.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/蔡明哲-从单点辅助到 Agent 闭环.pdf.md"
+  },
+  "43ccdd7f-98be-45ed-ba12-cc055774401e": {
+    "title": "周祥-构建 AI 的&ldquo;第二大脑&rdquo;：大规模多模态记忆平台技术实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/周祥-构建 AI 的&ldquo;第二大脑&rdquo;：大规模多模态记忆平台技术实践.pdf.md"
+  },
+  "db514f37-35dc-4510-9d65-d7c7b31d7667": {
+    "title": "闫文亮-让开关自我消亡：AI 赋能的 Feature Flag 全生命周期治理.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/闫文亮-让开关自我消亡：AI 赋能的 Feature Flag 全生命周期治理.pdf.md"
+  },
+  "d75ea2ab-6e8f-44fb-9362-56c5f719441a": {
+    "title": "胡宜峰-面向内容风控垂直领域的大小模型研发实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/胡宜峰-面向内容风控垂直领域的大小模型研发实践.pdf.md"
+  },
+  "4ca3125b-7139-449f-aeea-e33c89d0f93f": {
+    "title": "index",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/index.md"
+  },
+  "e56464c2-55b8-424a-9ef2-2b31e721dff3": {
+    "title": "何泳澔-面向工业场景的机器人操作（Robotic Manipulation）方案设计及落地实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/何泳澔-面向工业场景的机器人操作（Robotic Manipulation）方案设计及落地实践.pdf.md"
+  },
+  "83dbeed1-97ae-4807-b38d-355c319b063b": {
+    "title": "卢亿雷-DeepResearch X OpenClaw：实现路径与 Token 成本控制.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/卢亿雷-DeepResearch X OpenClaw：实现路径与 Token 成本控制.pdf.md"
+  },
+  "858ad0f2-7004-448c-a390-fb8d238352e4": {
+    "title": "Agent架构-多智能体-群体智能",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/Agent架构-多智能体-群体智能.md"
+  },
+  "68888d5e-d69f-4cb8-b66d-da77782080d5": {
+    "title": "党宇航-当玩家成为&ldquo;神&rdquo;，他希望与怎样的 AI 共处？.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/党宇航-当玩家成为&ldquo;神&rdquo;，他希望与怎样的 AI 共处？.pdf.md"
+  },
+  "ea3cf62f-f447-4232-8a05-090e73d95fa0": {
+    "title": "李文鹏-让 AI 运行在工程资产上：从 PRD 到上线的交付闭环、Hybrid 执行、 Doc 与 Code 联动.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/李文鹏-让 AI 运行在工程资产上：从 PRD 到上线的交付闭环、Hybrid 执行、 Doc 与 Code 联动.pdf.md"
+  },
+  "c681b2d7-39f0-4f21-ba07-0c821327c18a": {
+    "title": "宁振航-从拉群救火到AI排查：端到端智能诊断体系的工程实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/宁振航-从拉群救火到AI排查：端到端智能诊断体系的工程实践.pdf.md"
+  },
+  "b38a7af1-7632-41c0-9deb-ed6e3fa2aa18": {
+    "title": "石孝钢-京东零售 AIGC 百亿素材供给实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/石孝钢-京东零售 AIGC 百亿素材供给实践.pdf.md"
+  },
+  "ff3bd9d0-2df5-4536-8ba1-61387fc5c674": {
+    "title": "李卓豪-从 Copilot 到 DataAgent：企业级智能数据开发治理平台的技术演进和实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/李卓豪-从 Copilot 到 DataAgent：企业级智能数据开发治理平台的技术演进和实践.pdf.md"
+  },
+  "c2b0efb9-b454-43e1-943a-2d7a050c7bf4": {
+    "title": "刘杨-让推理引擎可被&ldquo;看见&rdquo;：大模型推理端到端 Token 级可观测工程实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/刘杨-让推理引擎可被&ldquo;看见&rdquo;：大模型推理端到端 Token 级可观测工程实践.pdf.md"
+  },
+  "f47bcf46-3a9c-4157-b92e-f9980e91aee7": {
+    "title": "主题分类整理",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/主题分类整理.md"
+  },
+  "ab420a79-9390-47bc-bfe5-b8b792705aa7": {
+    "title": "杨培军-xLLM-Rec：面向生成式推荐的高性能推理.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/杨培军-xLLM-Rec：面向生成式推荐的高性能推理.pdf.md"
+  },
+  "0dbc4ea1-9776-4f26-919e-8a1348e60a84": {
+    "title": "AIOps-SRE-运维",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/AIOps-SRE-运维.md"
+  },
+  "df1e887a-ca9a-42ff-8d11-5faea5dca093": {
+    "title": "郭春晓-蚂蚁阿福：从 0 到生产的医疗 Agent 工程化落地.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/郭春晓-蚂蚁阿福：从 0 到生产的医疗 Agent 工程化落地.pdf.md"
+  },
+  "cfb9c5b4-9321-4e45-8f19-5b7db160d4df": {
+    "title": "韩剑-自回归模型在视觉生成领域中的应用.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/韩剑-自回归模型在视觉生成领域中的应用.pdf.md"
+  },
+  "d5b1ef0b-a797-4bc7-9f58-61b991d4df1e": {
+    "title": "具身智能-机器人-IoT",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/具身智能-机器人-IoT.md"
+  },
+  "c75276b1-91f2-494a-bd94-822bc02e03f2": {
+    "title": "黄闻欣-超级团队进行时：从用 AI 到 AI 自己找活干.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/黄闻欣-超级团队进行时：从用 AI 到 AI 自己找活干.pdf.md"
+  },
+  "d0871c7f-1fb3-42e1-82fd-c4f5ddf034cc": {
+    "title": "Agent-记忆与知识管理",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/Agent-记忆与知识管理.md"
+  },
+  "9cb86e55-3a94-4507-9b7b-90d9f5ef9543": {
+    "title": "邰康盛-蔚来销售大模型的工程应用与优化实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/邰康盛-蔚来销售大模型的工程应用与优化实践.pdf.md"
+  },
+  "cac7fabe-52a1-40c1-b59e-15e12cfae103": {
+    "title": "田云龙-AI-in-SRE-Loop.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/田云龙-AI-in-SRE-Loop.pdf.md"
+  },
+  "affa15b8-a3e0-4e19-aa76-ccfdfc67993a": {
+    "title": "吕菲-从WIMP到RMCP.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/吕菲-从WIMP到RMCP.pdf.md"
+  },
+  "80706274-3b14-4fbf-8289-71b1e351e770": {
+    "title": "林瑞虹-生成式 UI ：AI 交互新模式探索.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/林瑞虹-生成式 UI ：AI 交互新模式探索.pdf.md"
+  },
+  "ab8593db-6cc7-4b33-9850-867d1b6d0223": {
+    "title": "曹偲-DSL-Spec：TocoAI 的后端 Harness Engineering 实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/曹偲-DSL-Spec：TocoAI 的后端 Harness Engineering 实践.pdf.md"
+  },
+  "c668cdd8-99d4-44a5-ba42-0138e87abcea": {
+    "title": "郭清沛-Ming-Flash-Omni：全模态统一大模型的关键技术与实践.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/郭清沛-Ming-Flash-Omni：全模态统一大模型的关键技术与实践.pdf.md"
+  },
+  "e9165c06-a8bc-4eaa-aff1-ac5125b90b3b": {
+    "title": "尹辰轩-多模态+Agent 在培训与教育领域的应用.pdf",
+    "localPath": "/Users/zhangxueqing/Downloads/2026/尹辰轩-多模态+Agent 在培训与教育领域的应用.pdf.md"
+  }
+}

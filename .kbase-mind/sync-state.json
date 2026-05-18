@@ -1,0 +1,643 @@
+{
+  "repoId": "75537",
+  "lastSyncAt": "2026-05-07T02:02:36.258634+00:00",
+  "pages": {
+    "354a58a5-eb81-4c42-a316-54d8b2e0fb38": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/log.md",
+      "remotePageId": "354a58a5-eb81-4c42-a316-54d8b2e0fb38",
+      "remoteTitle": "log.md",
+      "lastPushedAt": "2026-05-06T13:52:33.303159+00:00",
+      "pulledContentHash": "b99258b65168220ef17605c60270cc16"
+    },
+    "7f443daa-d0e3-44fd-b228-f3e3c85dc2b4": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/赵文成-从个人经验到组织资产：小米运维知识沉淀的闭环实践.pdf.md",
+      "remotePageId": "7f443daa-d0e3-44fd-b228-f3e3c85dc2b4",
+      "remoteTitle": "赵文成-从个人经验到组织资产：小米运维知识沉淀的闭环实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.629420+00:00",
+      "pulledContentHash": "4ffa9e264488457c59c2a6b5344b8cba"
+    },
+    "db252a11-a4a8-4b1d-81ff-3d9346286f1a": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/MASS-RAG_ Multi-Agent Synthesis Retrieval-Augmented Generation.pdf.md",
+      "remotePageId": "db252a11-a4a8-4b1d-81ff-3d9346286f1a",
+      "remoteTitle": "MASS-RAG_ Multi-Agent Synthesis Retrieval-Augmented Generation.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.629703+00:00",
+      "pulledContentHash": "652c34915836a16e642d4691f761e873"
+    },
+    "bed5b41f-7642-4253-bcc0-6432012b2a8a": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/赵晗-数据闭环的差异化重构：从百 PB 自动驾驶经验到具身智能 AI 原生基建实践.pdf.md",
+      "remotePageId": "bed5b41f-7642-4253-bcc0-6432012b2a8a",
+      "remoteTitle": "赵晗-数据闭环的差异化重构：从百 PB 自动驾驶经验到具身智能 AI 原生基建实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.633617+00:00",
+      "pulledContentHash": "5845fcaa0104324158f05ac812ca20b2"
+    },
+    "b38a7af1-7632-41c0-9deb-ed6e3fa2aa18": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/石孝钢-京东零售 AIGC 百亿素材供给实践.pdf.md",
+      "remotePageId": "b38a7af1-7632-41c0-9deb-ed6e3fa2aa18",
+      "remoteTitle": "石孝钢-京东零售 AIGC 百亿素材供给实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.633288+00:00",
+      "pulledContentHash": "991f608f2ce5eabb788ce4d2da2d2bc9"
+    },
+    "427a38f4-6853-457a-a0ed-982a6d7efe8c": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/黄兆嵩-把 UI 生成接进流水线：基于半监督评测体系的 UI 自动化生产实践.pdf.md",
+      "remotePageId": "427a38f4-6853-457a-a0ed-982a6d7efe8c",
+      "remoteTitle": "黄兆嵩-把 UI 生成接进流水线：基于半监督评测体系的 UI 自动化生产实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.633382+00:00",
+      "pulledContentHash": "5ebae5fe2a544093dd57f552f26d0389"
+    },
+    "e56464c2-55b8-424a-9ef2-2b31e721dff3": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/何泳澔-面向工业场景的机器人操作（Robotic Manipulation）方案设计及落地实践.pdf.md",
+      "remotePageId": "e56464c2-55b8-424a-9ef2-2b31e721dff3",
+      "remoteTitle": "何泳澔-面向工业场景的机器人操作（Robotic Manipulation）方案设计及落地实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.624251+00:00",
+      "pulledContentHash": "f73cedb7aa0e221e9c6715571f6d9f27"
+    },
+    "0d8f617d-edea-49b0-a750-6c80c0f31175": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/朱江云-从 LLM 到 Omni：vLLM-Omni 的全模态推理架构演进.pdf.md",
+      "remotePageId": "0d8f617d-edea-49b0-a750-6c80c0f31175",
+      "remoteTitle": "朱江云-从 LLM 到 Omni：vLLM-Omni 的全模态推理架构演进.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.631044+00:00",
+      "pulledContentHash": "b9ce3f3720bc1dc973b39191183fe10b"
+    },
+    "48c0cb18-a084-40ef-9210-9fc0dc4a542e": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/多模态-图像生成-语音.md",
+      "remotePageId": "48c0cb18-a084-40ef-9210-9fc0dc4a542e",
+      "remoteTitle": "多模态-图像生成-语音.md",
+      "lastPushedAt": "2026-05-07T02:02:36.258277+00:00",
+      "pulledContentHash": "038b19841ab17aa4ece25d81e997892f"
+    },
+    "14753e86-df31-49e9-be74-05d7c57290e4": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/企业级应用与行业实践.md",
+      "remotePageId": "14753e86-df31-49e9-be74-05d7c57290e4",
+      "remoteTitle": "企业级应用与行业实践.md",
+      "lastPushedAt": "2026-05-07T02:02:36.258133+00:00",
+      "pulledContentHash": "3f4c5bfc9a14d24e5a347c52f038a1f6"
+    },
+    "34ef17af-f8ac-4511-bc06-4d57a5df66dd": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/陈彪-ZillizTown：基于 Milvus 与 Claude Code 打造企业版 OpenClaw.pdf.md",
+      "remotePageId": "34ef17af-f8ac-4511-bc06-4d57a5df66dd",
+      "remoteTitle": "陈彪-ZillizTown：基于 Milvus 与 Claude Code 打造企业版 OpenClaw.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.625143+00:00",
+      "pulledContentHash": "c4ba660f6e21dc372b53d39244de79cd"
+    },
+    "605d1722-0d80-40df-805a-1d7c08f1f5b9": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/赵钰莹-企业 AI 应用全景：从试点热潮到规模落地的真实分水岭.pdf.md",
+      "remotePageId": "605d1722-0d80-40df-805a-1d7c08f1f5b9",
+      "remoteTitle": "赵钰莹-企业 AI 应用全景：从试点热潮到规模落地的真实分水岭.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.624826+00:00",
+      "pulledContentHash": "2ee714118535692624db9a125fabcb1b"
+    },
+    "df1e887a-ca9a-42ff-8d11-5faea5dca093": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/郭春晓-蚂蚁阿福：从 0 到生产的医疗 Agent 工程化落地.pdf.md",
+      "remotePageId": "df1e887a-ca9a-42ff-8d11-5faea5dca093",
+      "remoteTitle": "郭春晓-蚂蚁阿福：从 0 到生产的医疗 Agent 工程化落地.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.631692+00:00",
+      "pulledContentHash": "c9f2ff9f59d9fefc0d166e83a58452b9"
+    },
+    "6ca20243-a177-4ea3-9aff-94a80fcb92f8": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/交互范式-生成式UI.md",
+      "remotePageId": "6ca20243-a177-4ea3-9aff-94a80fcb92f8",
+      "remoteTitle": "交互范式-生成式UI.md",
+      "lastPushedAt": "2026-05-06T13:52:33.302704+00:00",
+      "pulledContentHash": "0a9c7d59feab81ec9d66dafbd04af18e"
+    },
+    "d3d2f72f-9583-4cc7-8f4e-1bb858fa00a6": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/蔡雪建-大前端性能优化新范式：AI 火焰图在亿级 App 中的落地.pdf.md",
+      "remotePageId": "d3d2f72f-9583-4cc7-8f4e-1bb858fa00a6",
+      "remoteTitle": "蔡雪建-大前端性能优化新范式：AI 火焰图在亿级 App 中的落地.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.629119+00:00",
+      "pulledContentHash": "9581590e8d7da9ee89f9e0e3ad35ae85"
+    },
+    "7b530946-57d0-4fd6-8a57-c71f6b827b48": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/苏杰-从&ldquo;工具&rdquo;到&ldquo;同事&rdquo;&mdash;&mdash;AI 时代的产品进化.pdf.md",
+      "remotePageId": "7b530946-57d0-4fd6-8a57-c71f6b827b48",
+      "remoteTitle": "苏杰-从&ldquo;工具&rdquo;到&ldquo;同事&rdquo;&mdash;&mdash;AI 时代的产品进化.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.630072+00:00",
+      "pulledContentHash": "8493d29a00eacf67815769901f1eb7bb"
+    },
+    "f604b967-b17a-42df-b821-052731851b6a": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/刘刚-有道龙虾LobsterAI的养成与实践.pdf.md",
+      "remotePageId": "f604b967-b17a-42df-b821-052731851b6a",
+      "remoteTitle": "刘刚-有道龙虾LobsterAI的养成与实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.628771+00:00",
+      "pulledContentHash": "07bf3071913ed2025ab9a3a13d92c158"
+    },
+    "d4c11e6c-720e-4255-96d0-a8570033e80f": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/蔡明哲-从单点辅助到 Agent 闭环.pdf.md",
+      "remotePageId": "d4c11e6c-720e-4255-96d0-a8570033e80f",
+      "remoteTitle": "蔡明哲-从单点辅助到 Agent 闭环.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.629508+00:00",
+      "pulledContentHash": "a12c9e751a4b092c12435866c0dd761d"
+    },
+    "179fa59b-f2d2-4b62-a655-e12a22d5553f": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/韦韬博士-智能革命时代：自主智能体兴起与安全范式重塑.pdf.md",
+      "remotePageId": "179fa59b-f2d2-4b62-a655-e12a22d5553f",
+      "remoteTitle": "韦韬博士-智能革命时代：自主智能体兴起与安全范式重塑.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.631159+00:00",
+      "pulledContentHash": "6f5072ed06326a4a3a8f9549f9ac5b35"
+    },
+    "6297d136-ce1c-4664-b488-e10d47d5087c": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/测试自动化-UI自动化.md",
+      "remotePageId": "6297d136-ce1c-4664-b488-e10d47d5087c",
+      "remoteTitle": "测试自动化-UI自动化.md",
+      "lastPushedAt": "2026-05-07T02:02:36.257247+00:00",
+      "pulledContentHash": "70d5ffbaa7629a57eb64a0782b2dc2b5"
+    },
+    "c681b2d7-39f0-4f21-ba07-0c821327c18a": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/宁振航-从拉群救火到AI排查：端到端智能诊断体系的工程实践.pdf.md",
+      "remotePageId": "c681b2d7-39f0-4f21-ba07-0c821327c18a",
+      "remoteTitle": "宁振航-从拉群救火到AI排查：端到端智能诊断体系的工程实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.624923+00:00",
+      "pulledContentHash": "b0705ed4ef72d2294303d2022e332507"
+    },
+    "9cb86e55-3a94-4507-9b7b-90d9f5ef9543": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/邰康盛-蔚来销售大模型的工程应用与优化实践.pdf.md",
+      "remotePageId": "9cb86e55-3a94-4507-9b7b-90d9f5ef9543",
+      "remoteTitle": "邰康盛-蔚来销售大模型的工程应用与优化实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.626334+00:00",
+      "pulledContentHash": "2a5337fc64b8e1f03bbb87604095edc5"
+    },
+    "c75276b1-91f2-494a-bd94-822bc02e03f2": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/黄闻欣-超级团队进行时：从用 AI 到 AI 自己找活干.pdf.md",
+      "remotePageId": "c75276b1-91f2-494a-bd94-822bc02e03f2",
+      "remoteTitle": "黄闻欣-超级团队进行时：从用 AI 到 AI 自己找活干.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.632549+00:00",
+      "pulledContentHash": "15a0d42dec4749a51f8d57aa73ed48ed"
+    },
+    "c2b0efb9-b454-43e1-943a-2d7a050c7bf4": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/刘杨-让推理引擎可被&ldquo;看见&rdquo;：大模型推理端到端 Token 级可观测工程实践.pdf.md",
+      "remotePageId": "c2b0efb9-b454-43e1-943a-2d7a050c7bf4",
+      "remoteTitle": "刘杨-让推理引擎可被&ldquo;看见&rdquo;：大模型推理端到端 Token 级可观测工程实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.631791+00:00",
+      "pulledContentHash": "252bf7044fb1946600276b8f686f4cf4"
+    },
+    "11de550d-f1d8-46df-a9aa-594852318dbf": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/黄东旭-The Age of Autonomous Systems 自主系统的时代.pdf.md",
+      "remotePageId": "11de550d-f1d8-46df-a9aa-594852318dbf",
+      "remoteTitle": "黄东旭-The Age of Autonomous Systems 自主系统的时代.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.627195+00:00",
+      "pulledContentHash": "6082ad6ea54c1ec71af63e8103a892db"
+    },
+    "b7cbbf1e-c7f1-49d8-aa8e-652101a01359": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/当 K8s 遇见 Ray：大模型时代 AI Workload 调度的通用范式.pdf.md",
+      "remotePageId": "b7cbbf1e-c7f1-49d8-aa8e-652101a01359",
+      "remoteTitle": "当 K8s 遇见 Ray：大模型时代 AI Workload 调度的通用范式.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.633050+00:00",
+      "pulledContentHash": "bf1e9490cfa0f670c35932d783f63dbf"
+    },
+    "1f9d718e-43c5-49ca-982c-0a716ccababb": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/邓小红-AI 搜索场景下的生成式 UI 工程实践.pdf.md",
+      "remotePageId": "1f9d718e-43c5-49ca-982c-0a716ccababb",
+      "remoteTitle": "邓小红-AI 搜索场景下的生成式 UI 工程实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.627362+00:00",
+      "pulledContentHash": "a9fc1e59eb90c13e01fe27fe9976dfdb"
+    },
+    "96bda4f2-3df4-4693-b621-aa7979d9c8d5": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/项泳彪-淘宝闪购AI 驱动 UI 自动化提效实践.pdf.md",
+      "remotePageId": "96bda4f2-3df4-4693-b621-aa7979d9c8d5",
+      "remoteTitle": "项泳彪-淘宝闪购AI 驱动 UI 自动化提效实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.626579+00:00",
+      "pulledContentHash": "02fcdaf3a5d933b6454bcf261ccf5e12"
+    },
+    "f5fc6d75-c161-4470-b33e-e07efad92ca2": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/推荐系统-搜索-数据分析.md",
+      "remotePageId": "f5fc6d75-c161-4470-b33e-e07efad92ca2",
+      "remoteTitle": "推荐系统-搜索-数据分析.md",
+      "lastPushedAt": "2026-05-06T13:52:33.302888+00:00",
+      "pulledContentHash": "3f5eda29fe109adb95582fe909225fb1"
+    },
+    "6ee6f8e9-d7ac-42d2-bc1c-0d1eb9bdb0a3": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/打破&ldquo;人月神话&rdquo;，Agent 重塑风控场景产运研职能-王东旭.pdf.md",
+      "remotePageId": "6ee6f8e9-d7ac-42d2-bc1c-0d1eb9bdb0a3",
+      "remoteTitle": "打破&ldquo;人月神话&rdquo;，Agent 重塑风控场景产运研职能-王东旭.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.625615+00:00",
+      "pulledContentHash": "3e94f2b2f0a6452a43e1a8cfea2f1506"
+    },
+    "d98b2601-db1e-46ca-9661-847bc5e80ae5": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/董正心-AI 大模型重塑垂域任务：淘宝闪购搜推商品理解的全新建模.pdf.md",
+      "remotePageId": "d98b2601-db1e-46ca-9661-847bc5e80ae5",
+      "remoteTitle": "董正心-AI 大模型重塑垂域任务：淘宝闪购搜推商品理解的全新建模.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.628301+00:00",
+      "pulledContentHash": "f17c1de20a9198462b983ff69bae27ef"
+    },
+    "cc328dd8-e6e9-4ab5-be66-56c3fc61215c": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/From Computer Use to Datacenter Use for AI.pdf.md",
+      "remotePageId": "cc328dd8-e6e9-4ab5-be66-56c3fc61215c",
+      "remoteTitle": "From Computer Use to Datacenter Use for AI.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.626418+00:00",
+      "pulledContentHash": "a89ff26aa1212988207475f7912c3309"
+    },
+    "d5b1ef0b-a797-4bc7-9f58-61b991d4df1e": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/具身智能-机器人-IoT.md",
+      "remotePageId": "d5b1ef0b-a797-4bc7-9f58-61b991d4df1e",
+      "remoteTitle": "具身智能-机器人-IoT.md",
+      "lastPushedAt": "2026-05-07T02:02:36.258028+00:00",
+      "pulledContentHash": "9d0f31a47f38d9c71ac7f290bed33315"
+    },
+    "e4ad172e-6f65-477c-9775-20984daf4471": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/张昊阳-Evomap如何让Agent从单体智能到群体进化.pdf.md",
+      "remotePageId": "e4ad172e-6f65-477c-9775-20984daf4471",
+      "remoteTitle": "张昊阳-Evomap如何让Agent从单体智能到群体进化.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.632161+00:00",
+      "pulledContentHash": "27626a170ee8f7df588206af7533bf9d"
+    },
+    "acb5532d-8cfa-4deb-8888-c128c0f26ea8": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/李克华-淘宝闪购：从骑手智能助手业务落地到 Agent 平台化建设.pdf.md",
+      "remotePageId": "acb5532d-8cfa-4deb-8888-c128c0f26ea8",
+      "remoteTitle": "李克华-淘宝闪购：从骑手智能助手业务落地到 Agent 平台化建设.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.629597+00:00",
+      "pulledContentHash": "b1d6ba98e82ef3c62a484416549b84d1"
+    },
+    "346692d6-4566-471c-b30e-a154a672a24a": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/李元庆-具身智能 Agent：从 VLA:VA 模型到物理世界交互的落地实践.pdf.md",
+      "remotePageId": "346692d6-4566-471c-b30e-a154a672a24a",
+      "remoteTitle": "李元庆-具身智能 Agent：从 VLA:VA 模型到物理世界交互的落地实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.629798+00:00",
+      "pulledContentHash": "892d97a20766bc1b112e8471696f8a65"
+    },
+    "c793a1d0-9756-4f7c-b186-a64370d8f53f": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/王新波-从 AI 取数到智能分析：企业级数据-Agent 的多阶段演进与工程化落地.pdf.md",
+      "remotePageId": "c793a1d0-9756-4f7c-b186-a64370d8f53f",
+      "remoteTitle": "王新波-从 AI 取数到智能分析：企业级数据-Agent 的多阶段演进与工程化落地.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.629908+00:00",
+      "pulledContentHash": "4f1ac3f059ace83e95aa0a74381bf6f1"
+    },
+    "1bd9cddf-5094-44c9-8791-e3d1ee4ea478": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/赵庆杰-从一次会话到亿级并发：构建可扩展、可隔离的 AI Agent 运行环境.pdf.md",
+      "remotePageId": "1bd9cddf-5094-44c9-8791-e3d1ee4ea478",
+      "remoteTitle": "赵庆杰-从一次会话到亿级并发：构建可扩展、可隔离的 AI Agent 运行环境.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.629032+00:00",
+      "pulledContentHash": "b3057acd59527d9e9a5b82d90356799c"
+    },
+    "9567fabd-20dd-4bcd-938f-01268f714a90": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/邓立山-可复制的 AI Coding 全栈实战：比 OpenSpec 更轻量、更丝滑.pdf.md",
+      "remotePageId": "9567fabd-20dd-4bcd-938f-01268f714a90",
+      "remoteTitle": "邓立山-可复制的 AI Coding 全栈实战：比 OpenSpec 更轻量、更丝滑.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.633847+00:00",
+      "pulledContentHash": "59e6d4fcd4f7b797c975d776522ec1d7"
+    },
+    "ab420a79-9390-47bc-bfe5-b8b792705aa7": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/杨培军-xLLM-Rec：面向生成式推荐的高性能推理.pdf.md",
+      "remotePageId": "ab420a79-9390-47bc-bfe5-b8b792705aa7",
+      "remoteTitle": "杨培军-xLLM-Rec：面向生成式推荐的高性能推理.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.630491+00:00",
+      "pulledContentHash": "f72fd3f8f15f446f9a307c7b63c52bae"
+    },
+    "68888d5e-d69f-4cb8-b66d-da77782080d5": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/党宇航-当玩家成为&ldquo;神&rdquo;，他希望与怎样的 AI 共处？.pdf.md",
+      "remotePageId": "68888d5e-d69f-4cb8-b66d-da77782080d5",
+      "remoteTitle": "党宇航-当玩家成为&ldquo;神&rdquo;，他希望与怎样的 AI 共处？.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.625344+00:00",
+      "pulledContentHash": "57777b0d9fa47ea523b79951c3ec26ac"
+    },
+    "80706274-3b14-4fbf-8289-71b1e351e770": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/林瑞虹-生成式 UI ：AI 交互新模式探索.pdf.md",
+      "remotePageId": "80706274-3b14-4fbf-8289-71b1e351e770",
+      "remoteTitle": "林瑞虹-生成式 UI ：AI 交互新模式探索.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.631977+00:00",
+      "pulledContentHash": "ca1b8a228841e30aec595a5e3e9924d3"
+    },
+    "0dbc4ea1-9776-4f26-919e-8a1348e60a84": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/AIOps-SRE-运维.md",
+      "remotePageId": "0dbc4ea1-9776-4f26-919e-8a1348e60a84",
+      "remoteTitle": "AIOps-SRE-运维.md",
+      "lastPushedAt": "2026-05-07T02:02:36.257345+00:00",
+      "pulledContentHash": "394032a3e8b9a977b4f8de1875a8208e"
+    },
+    "43ccdd7f-98be-45ed-ba12-cc055774401e": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/周祥-构建 AI 的&ldquo;第二大脑&rdquo;：大规模多模态记忆平台技术实践.pdf.md",
+      "remotePageId": "43ccdd7f-98be-45ed-ba12-cc055774401e",
+      "remoteTitle": "周祥-构建 AI 的&ldquo;第二大脑&rdquo;：大规模多模态记忆平台技术实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.628044+00:00",
+      "pulledContentHash": "b987d7597780840c2a68231c0268b2ac"
+    },
+    "f47bcf46-3a9c-4157-b92e-f9980e91aee7": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/主题分类整理.md",
+      "remotePageId": "f47bcf46-3a9c-4157-b92e-f9980e91aee7",
+      "remoteTitle": "主题分类整理.md",
+      "lastPushedAt": "2026-05-06T13:52:33.303393+00:00",
+      "pulledContentHash": "af9bb82e2236303314b20fb927c7fd5d"
+    },
+    "6676d78e-f8b8-4a77-9900-53b81dddc943": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/晁岳攀 (鸟窝)-智能体架构的降龙十八掌：从原型到工程落地的&ldquo;生死取舍&rdquo;.pdf.md",
+      "remotePageId": "6676d78e-f8b8-4a77-9900-53b81dddc943",
+      "remoteTitle": "晁岳攀 (鸟窝)-智能体架构的降龙十八掌：从原型到工程落地的&ldquo;生死取舍&rdquo;.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.626493+00:00",
+      "pulledContentHash": "6daa7e60b77f73d7ae60b3b6a977a1ee"
+    },
+    "4bcc25e9-1060-48b3-ba61-cfeac6f4e9a7": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/教育-游戏-娱乐.md",
+      "remotePageId": "4bcc25e9-1060-48b3-ba61-cfeac6f4e9a7",
+      "remoteTitle": "教育-游戏-娱乐.md",
+      "lastPushedAt": "2026-05-07T02:02:36.257699+00:00",
+      "pulledContentHash": "01fd1da204e9686f196e311b9f1cec34"
+    },
+    "1629ad31-427c-4d3f-8dc4-562699433187": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/基础设施-调度与-Agent_Runtime.md",
+      "remotePageId": "1629ad31-427c-4d3f-8dc4-562699433187",
+      "remoteTitle": "基础设施-调度与-Agent_Runtime.md",
+      "lastPushedAt": "2026-05-07T02:02:36.258522+00:00",
+      "pulledContentHash": "3cff892728eccddeac10a1b85e82d93a"
+    },
+    "45500c0f-ff02-44b5-9d1a-edbd87090712": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/log.md",
+      "remotePageId": "45500c0f-ff02-44b5-9d1a-edbd87090712",
+      "remoteTitle": "log.md",
+      "lastPushedAt": "2026-05-06T13:52:29.629997+00:00",
+      "pulledContentHash": "c04e7b405037ec4cb893980cff6a94ca"
+    },
+    "c741812a-e076-4280-b305-6407932a8b44": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/施凯-Agent 记忆系统在 eBay 支付风控团队的探索与实践.pdf.md",
+      "remotePageId": "c741812a-e076-4280-b305-6407932a8b44",
+      "remoteTitle": "施凯-Agent 记忆系统在 eBay 支付风控团队的探索与实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.626948+00:00",
+      "pulledContentHash": "c532f4169a911680fe3499286885ec63"
+    },
+    "db514f37-35dc-4510-9d65-d7c7b31d7667": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/闫文亮-让开关自我消亡：AI 赋能的 Feature Flag 全生命周期治理.pdf.md",
+      "remotePageId": "db514f37-35dc-4510-9d65-d7c7b31d7667",
+      "remoteTitle": "闫文亮-让开关自我消亡：AI 赋能的 Feature Flag 全生命周期治理.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.625987+00:00",
+      "pulledContentHash": "77dd2c1461457a8cd4a26f4d861734d3"
+    },
+    "cac7fabe-52a1-40c1-b59e-15e12cfae103": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/田云龙-AI-in-SRE-Loop.pdf.md",
+      "remotePageId": "cac7fabe-52a1-40c1-b59e-15e12cfae103",
+      "remoteTitle": "田云龙-AI-in-SRE-Loop.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.631466+00:00",
+      "pulledContentHash": "91cc31dd530b92f6daa6815196447aed"
+    },
+    "16fb11b6-ab2f-4e64-81f4-19e9dc63f36c": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/章平-从盲目调优到数据驱动-大规模 Agent 的评估工程实践.pdf.md",
+      "remotePageId": "16fb11b6-ab2f-4e64-81f4-19e9dc63f36c",
+      "remoteTitle": "章平-从盲目调优到数据驱动-大规模 Agent 的评估工程实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.633466+00:00",
+      "pulledContentHash": "f7ea7804e31056751346221b42a9579c"
+    },
+    "affa15b8-a3e0-4e19-aa76-ccfdfc67993a": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/吕菲-从WIMP到RMCP.pdf.md",
+      "remotePageId": "affa15b8-a3e0-4e19-aa76-ccfdfc67993a",
+      "remoteTitle": "吕菲-从WIMP到RMCP.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.630572+00:00",
+      "pulledContentHash": "5193a6434c14bf4554c62f3504b7d9d8"
+    },
+    "1f6c5ce7-1473-4e1d-8408-c1d9fe8fda0e": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/张延钊-Qwen-VL-Embedding：多模态向量与排序模型的发展与应用.pdf.md",
+      "remotePageId": "1f6c5ce7-1473-4e1d-8408-c1d9fe8fda0e",
+      "remoteTitle": "张延钊-Qwen-VL-Embedding：多模态向量与排序模型的发展与应用.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.625236+00:00",
+      "pulledContentHash": "a5187b49290d7c7450f49ba20beab641"
+    },
+    "f9e86573-f326-4a26-b398-b096744c30e1": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/徐文健-杀死&ldquo;流水线&rdquo;： ColaOS（ListenHub）如何构建 AI 时代的液态超级团队.pdf.md",
+      "remotePageId": "f9e86573-f326-4a26-b398-b096744c30e1",
+      "remoteTitle": "徐文健-杀死&ldquo;流水线&rdquo;： ColaOS（ListenHub）如何构建 AI 时代的液态超级团队.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.626770+00:00",
+      "pulledContentHash": "a4f803fd0f8e64b6a8041a057bddf3c5"
+    },
+    "b877c5fd-67c1-461c-98df-7e555f8925e4": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/季旭 博士-AI Agent 的记忆中间件：火山 Mem0 架构拆解及落地实践.pdf.md",
+      "remotePageId": "b877c5fd-67c1-461c-98df-7e555f8925e4",
+      "remoteTitle": "季旭 博士-AI Agent 的记忆中间件：火山 Mem0 架构拆解及落地实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.630150+00:00",
+      "pulledContentHash": "a5d5c4a14a161af8cd8b09cb2bc1a367"
+    },
+    "ab8593db-6cc7-4b33-9850-867d1b6d0223": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/曹偲-DSL-Spec：TocoAI 的后端 Harness Engineering 实践.pdf.md",
+      "remotePageId": "ab8593db-6cc7-4b33-9850-867d1b6d0223",
+      "remoteTitle": "曹偲-DSL-Spec：TocoAI 的后端 Harness Engineering 实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.630903+00:00",
+      "pulledContentHash": "b1e9f622854b7dd967bed462112696fe"
+    },
+    "ea3cf62f-f447-4232-8a05-090e73d95fa0": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/李文鹏-让 AI 运行在工程资产上：从 PRD 到上线的交付闭环、Hybrid 执行、 Doc 与 Code 联动.pdf.md",
+      "remotePageId": "ea3cf62f-f447-4232-8a05-090e73d95fa0",
+      "remoteTitle": "李文鹏-让 AI 运行在工程资产上：从 PRD 到上线的交付闭环、Hybrid 执行、 Doc 与 Code 联动.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.632471+00:00",
+      "pulledContentHash": "e492165969b02224b47b8eca35518f38"
+    },
+    "ffdc38a5-f380-4ba7-bf88-287a177bad92": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/组织变革-团队协作-产品.md",
+      "remotePageId": "ffdc38a5-f380-4ba7-bf88-287a177bad92",
+      "remoteTitle": "组织变革-团队协作-产品.md",
+      "lastPushedAt": "2026-05-07T02:02:36.257806+00:00",
+      "pulledContentHash": "009605fb5c14514b092138cfdbcd48c8"
+    },
+    "fdf25170-c181-4d68-aef1-787dd8157c57": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/陶宇田-OpenSandbox：重新思考 Agent 时代的 Runtime.pdf.md",
+      "remotePageId": "fdf25170-c181-4d68-aef1-787dd8157c57",
+      "remoteTitle": "陶宇田-OpenSandbox：重新思考 Agent 时代的 Runtime.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.626851+00:00",
+      "pulledContentHash": "ada3bcb5f9ae5c73bbce36f1f40e55ca"
+    },
+    "65c1cb6e-3bda-4c90-9b1f-95b076be998a": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/AI-Coding-平台与工程实践.md",
+      "remotePageId": "65c1cb6e-3bda-4c90-9b1f-95b076be998a",
+      "remoteTitle": "AI-Coding-平台与工程实践.md",
+      "lastPushedAt": "2026-05-07T02:02:36.258385+00:00",
+      "pulledContentHash": "15e6045ba135251f3c853541e0549bc2"
+    },
+    "fede346b-a31e-48ec-b2aa-61e497735830": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/郭勇良-复杂业务场景下 RCA Agent 的探索实践.pdf.md",
+      "remotePageId": "fede346b-a31e-48ec-b2aa-61e497735830",
+      "remoteTitle": "郭勇良-复杂业务场景下 RCA Agent 的探索实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.630661+00:00",
+      "pulledContentHash": "213e160dc6ba75605cd2bdfe658580cc"
+    },
+    "ff3bd9d0-2df5-4536-8ba1-61387fc5c674": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/李卓豪-从 Copilot 到 DataAgent：企业级智能数据开发治理平台的技术演进和实践.pdf.md",
+      "remotePageId": "ff3bd9d0-2df5-4536-8ba1-61387fc5c674",
+      "remoteTitle": "李卓豪-从 Copilot 到 DataAgent：企业级智能数据开发治理平台的技术演进和实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.632669+00:00",
+      "pulledContentHash": "52ca591a5ce578d8ed0d6437b132b0a4"
+    },
+    "aaf139cc-9a61-4f69-9905-03a5a0438962": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/Sunny Duan-智能体安全：基于AI Native的防御架构和实践.pdf.md",
+      "remotePageId": "aaf139cc-9a61-4f69-9905-03a5a0438962",
+      "remoteTitle": "Sunny Duan-智能体安全：基于AI Native的防御架构和实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.628942+00:00",
+      "pulledContentHash": "4caebeb1e2a1db7436cf01a8dbfbe3a2"
+    },
+    "d75ea2ab-6e8f-44fb-9362-56c5f719441a": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/胡宜峰-面向内容风控垂直领域的大小模型研发实践.pdf.md",
+      "remotePageId": "d75ea2ab-6e8f-44fb-9362-56c5f719441a",
+      "remoteTitle": "胡宜峰-面向内容风控垂直领域的大小模型研发实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.630239+00:00",
+      "pulledContentHash": "d0e126d59bf50f6c9feaabe6a89d1434"
+    },
+    "e042b879-18dc-4e23-a4b7-a44e6a33b7a1": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/刘至浩-基于 &ldquo;假设-验证&rdquo; 闭环的 RCA Agent 实践.pdf.md",
+      "remotePageId": "e042b879-18dc-4e23-a4b7-a44e6a33b7a1",
+      "remoteTitle": "刘至浩-基于 &ldquo;假设-验证&rdquo; 闭环的 RCA Agent 实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.631372+00:00",
+      "pulledContentHash": "34865da8eb350f2209ef8f8c5d68666d"
+    },
+    "4ca3125b-7139-449f-aeea-e33c89d0f93f": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/index.md",
+      "remotePageId": "4ca3125b-7139-449f-aeea-e33c89d0f93f",
+      "remoteTitle": "index.md",
+      "lastPushedAt": "2026-05-06T13:52:33.303276+00:00",
+      "pulledContentHash": "e1495d0e1d7f48dc95eb44c52411bda3"
+    },
+    "4ec306fd-16a5-4c04-9fcf-3b33d6610701": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/季万强-面向 AI 原生负载的统一弹性调度体系：Aether 架构实践.pdf.md",
+      "remotePageId": "4ec306fd-16a5-4c04-9fcf-3b33d6610701",
+      "remoteTitle": "季万强-面向 AI 原生负载的统一弹性调度体系：Aether 架构实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.625450+00:00",
+      "pulledContentHash": "84623dffbbe171f9ec49a9cab217306e"
+    },
+    "f1343a96-a589-4a24-baae-2bb963ee5d9c": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/Clement-从推理到执行：构建 AI Agent 全链路无侵入可观测体系.pdf.md",
+      "remotePageId": "f1343a96-a589-4a24-baae-2bb963ee5d9c",
+      "remoteTitle": "Clement-从推理到执行：构建 AI Agent 全链路无侵入可观测体系.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.627288+00:00",
+      "pulledContentHash": "31307a226d7c9a3fb420cec23cd0e02b"
+    },
+    "c668cdd8-99d4-44a5-ba42-0138e87abcea": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/郭清沛-Ming-Flash-Omni：全模态统一大模型的关键技术与实践.pdf.md",
+      "remotePageId": "c668cdd8-99d4-44a5-ba42-0138e87abcea",
+      "remoteTitle": "郭清沛-Ming-Flash-Omni：全模态统一大模型的关键技术与实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.628217+00:00",
+      "pulledContentHash": "bd81dd428a5a847d968bbe4a61e06be7"
+    },
+    "bf0585ee-e37b-42ba-bfc2-e3543cd3242f": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/张亦驰-小红书 GUI Agent 在智能化测试中的工程落地实践.pdf.md",
+      "remotePageId": "bf0585ee-e37b-42ba-bfc2-e3543cd3242f",
+      "remoteTitle": "张亦驰-小红书 GUI Agent 在智能化测试中的工程落地实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.627798+00:00",
+      "pulledContentHash": "6003da266eae77f22773092e13ec8065"
+    },
+    "cfb9c5b4-9321-4e45-8f19-5b7db160d4df": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/韩剑-自回归模型在视觉生成领域中的应用.pdf.md",
+      "remotePageId": "cfb9c5b4-9321-4e45-8f19-5b7db160d4df",
+      "remoteTitle": "韩剑-自回归模型在视觉生成领域中的应用.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.628385+00:00",
+      "pulledContentHash": "7880581fa3487478e4321a71286123fe"
+    },
+    "83dbeed1-97ae-4807-b38d-355c319b063b": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/卢亿雷-DeepResearch X OpenClaw：实现路径与 Token 成本控制.pdf.md",
+      "remotePageId": "83dbeed1-97ae-4807-b38d-355c319b063b",
+      "remoteTitle": "卢亿雷-DeepResearch X OpenClaw：实现路径与 Token 成本控制.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.630418+00:00",
+      "pulledContentHash": "9ad6787b34fb89add432f61824ba1e67"
+    },
+    "16303fb8-84fa-4cff-b4ee-2b97091d0b7e": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/吴杰-从烟囱到积木：基于 openYuanrong 的 AI Infra 实践.pdf.md",
+      "remotePageId": "16303fb8-84fa-4cff-b4ee-2b97091d0b7e",
+      "remoteTitle": "吴杰-从烟囱到积木：基于 openYuanrong 的 AI Infra 实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.630751+00:00",
+      "pulledContentHash": "e0093828e9d5ee7fd21ac037266aa9d0"
+    },
+    "82c585e6-4320-425a-8377-f5b1ca31be44": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/马云雷-AIOps Agent在运维RCA场景下的研发范式与数据飞轮实践.pdf.md",
+      "remotePageId": "82c585e6-4320-425a-8377-f5b1ca31be44",
+      "remoteTitle": "马云雷-AIOps Agent在运维RCA场景下的研发范式与数据飞轮实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.628472+00:00",
+      "pulledContentHash": "65b4fd70f0142d02090772089d8f9f92"
+    },
+    "d0871c7f-1fb3-42e1-82fd-c4f5ddf034cc": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/Agent-记忆与知识管理.md",
+      "remotePageId": "d0871c7f-1fb3-42e1-82fd-c4f5ddf034cc",
+      "remoteTitle": "Agent-记忆与知识管理.md",
+      "lastPushedAt": "2026-05-07T02:02:36.256690+00:00",
+      "pulledContentHash": "ab443ad57752f29551d75c99dd1da008"
+    },
+    "af53cba5-5b36-4f8f-ac0b-e248221efb59": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/裴彤 - 从 AIOps 到 Agent Ops：故障定位 Agent 的设计与实践.pdf.md",
+      "remotePageId": "af53cba5-5b36-4f8f-ac0b-e248221efb59",
+      "remoteTitle": "裴彤 - 从 AIOps 到 Agent Ops：故障定位 Agent 的设计与实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.624695+00:00",
+      "pulledContentHash": "713aec49ecc0835fd02d5caadd17861f"
+    },
+    "f26eab26-9186-4dd9-974d-849bd6947c10": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/何之真-存量修复 + 增量拦截：B 站代码债务治理实践.pdf.md",
+      "remotePageId": "f26eab26-9186-4dd9-974d-849bd6947c10",
+      "remoteTitle": "何之真-存量修复 + 增量拦截：B 站代码债务治理实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.627642+00:00",
+      "pulledContentHash": "53fe53d597c025d5b00cf1130c5c82ca"
+    },
+    "e9165c06-a8bc-4eaa-aff1-ac5125b90b3b": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/尹辰轩-多模态+Agent 在培训与教育领域的应用.pdf.md",
+      "remotePageId": "e9165c06-a8bc-4eaa-aff1-ac5125b90b3b",
+      "remoteTitle": "尹辰轩-多模态+Agent 在培训与教育领域的应用.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.629335+00:00",
+      "pulledContentHash": "4d773f452ff1fdbf900b020b96b94a40"
+    },
+    "214a083c-f790-4804-b66d-5d728b3156e1": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/徐翔-尽在上下文&mdash;&mdash;JoyCode 的企业级 AI Coding 实践.pdf.md",
+      "remotePageId": "214a083c-f790-4804-b66d-5d728b3156e1",
+      "remoteTitle": "徐翔-尽在上下文&mdash;&mdash;JoyCode 的企业级 AI Coding 实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.628132+00:00",
+      "pulledContentHash": "8970375967549babe63c06182c29a62c"
+    },
+    "ffe1aebb-7c43-444b-a709-c0604ee1fe4d": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/王曜明 博士-理解与生成一体化：统一多模态大模型的自回归路线.pdf.md",
+      "remotePageId": "ffe1aebb-7c43-444b-a709-c0604ee1fe4d",
+      "remoteTitle": "王曜明 博士-理解与生成一体化：统一多模态大模型的自回归路线.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.632268+00:00",
+      "pulledContentHash": "febbeea7cd92f270c1221c1485bcffd8"
+    },
+    "3415a26d-add7-4ba5-95d4-a7d093b0e309": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/仲思宇-基于业务流程管理的客户端AI Agent智能化测试实践.pdf.md",
+      "remotePageId": "3415a26d-add7-4ba5-95d4-a7d093b0e309",
+      "remoteTitle": "仲思宇-基于业务流程管理的客户端AI Agent智能化测试实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.625887+00:00",
+      "pulledContentHash": "f42bb45fb09d79a42acbb37ca495f654"
+    },
+    "92d2b92c-08db-4e6c-95f5-ea569354d916": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/钱世俊-给 Agent 做&ldquo;CT&rdquo;：大规模 Agent 的可观测与质量保障体系.pdf.md",
+      "remotePageId": "92d2b92c-08db-4e6c-95f5-ea569354d916",
+      "remoteTitle": "钱世俊-给 Agent 做&ldquo;CT&rdquo;：大规模 Agent 的可观测与质量保障体系.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.628663+00:00",
+      "pulledContentHash": "3add5ee891e4cbf49dae5170c3b1a19f"
+    },
+    "93077a3b-fdf9-4cb6-8d05-a7cb217018d9": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/牛万鹏-构建 Coding Agent 的飞轮：Feedback Loop、Benchmark、Agent Engineers.pdf.md",
+      "remotePageId": "93077a3b-fdf9-4cb6-8d05-a7cb217018d9",
+      "remoteTitle": "牛万鹏-构建 Coding Agent 的飞轮：Feedback Loop、Benchmark、Agent Engineers.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.632373+00:00",
+      "pulledContentHash": "3cd66941f2443466ed0d541dafde0263"
+    },
+    "c0338d52-7d04-4f30-87b6-ec673ca4e14b": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/彭佩乔-让每个员工都有一个 Coding Agent：蚂蚁 Vibe Coding 平台落地半年后的实践经验 .pdf.md",
+      "remotePageId": "c0338d52-7d04-4f30-87b6-ec673ca4e14b",
+      "remoteTitle": "彭佩乔-让每个员工都有一个 Coding Agent：蚂蚁 Vibe Coding 平台落地半年后的实践经验 .pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.632790+00:00",
+      "pulledContentHash": "b27d68901c5488242468b2927ce8c0e6"
+    },
+    "44e13e1b-ada6-440c-8d91-8cbf3ed5c7e7": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/可观测性-质量保障-安全.md",
+      "remotePageId": "44e13e1b-ada6-440c-8d91-8cbf3ed5c7e7",
+      "remoteTitle": "可观测性-质量保障-安全.md",
+      "lastPushedAt": "2026-05-07T02:02:36.257135+00:00",
+      "pulledContentHash": "f5910bf00bb3691f229bea1b7a6c17a3"
+    },
+    "c47c3c74-ee32-443d-bfec-03bcf5e15b1a": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/王思文-面向IoT 主动智能的用户历史压缩建模与生成式推荐实践.pdf.md",
+      "remotePageId": "c47c3c74-ee32-443d-bfec-03bcf5e15b1a",
+      "remoteTitle": "王思文-面向IoT 主动智能的用户历史压缩建模与生成式推荐实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.630326+00:00",
+      "pulledContentHash": "f7b4aa80c480aacb87abf747dc50a9f1"
+    },
+    "af88a397-fda0-49aa-81af-26f4e9c8f5db": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/李哲 博士-从&ldquo;不可验证&rdquo;到&ldquo;可迭代&rdquo;：分析型 AI 的多智能体工程实践.pdf.md",
+      "remotePageId": "af88a397-fda0-49aa-81af-26f4e9c8f5db",
+      "remoteTitle": "李哲 博士-从&ldquo;不可验证&rdquo;到&ldquo;可迭代&rdquo;：分析型 AI 的多智能体工程实践.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.632900+00:00",
+      "pulledContentHash": "9df7abe64112ed0d28eba1a20f540709"
+    },
+    "52517726-eb7e-4b5a-8996-121170fd8df9": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/李云鑫-从 Copilot 到 Director：多模态智能体如何接管 AIGC 流程.pdf.md",
+      "remotePageId": "52517726-eb7e-4b5a-8996-121170fd8df9",
+      "remoteTitle": "李云鑫-从 Copilot 到 Director：多模态智能体如何接管 AIGC 流程.pdf.md",
+      "lastPushedAt": "2026-05-06T13:52:29.628852+00:00",
+      "pulledContentHash": "b27615305998e49812dc6f77c6d7a52d"
+    },
+    "858ad0f2-7004-448c-a390-fb8d238352e4": {
+      "localPath": "/Users/zhangxueqing/Downloads/2026/_wiki/Agent架构-多智能体-群体智能.md",
+      "remotePageId": "858ad0f2-7004-448c-a390-fb8d238352e4",
+      "remoteTitle": "Agent架构-多智能体-群体智能.md",
+      "lastPushedAt": "2026-05-07T02:02:36.257917+00:00",
+      "pulledContentHash": "7c3695a22a3969e54cef590100ed1868"
+    }
+  }
+}
